@@ -1,0 +1,118 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Main form container */
+.container {
+    width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 4px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 18px;
+}
+
+label span {
+    color: red;
+}
+
+/* Name fields */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.row input[type="text"] {
+    width: 220px;
+    padding: 7px;
+}
+
+/* Email field */
+input[type="email"] {
+    width: 460px;
+    padding: 7px;
+    margin-top: 8px;
+}
+
+/* Star rating */
+.stars {
+    color: orange;
+    font-size: 22px;
+    margin-top: 8px;
+}
+
+.sub-text {
+    font-size: 13px;
+    color: gray;
+    margin-top: 5px;
+}
+
+/* Tables (no box look) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    font-weight: bold;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: none;
+    padding: 10px;
+    text-align: center;
+}
+
+/* First column text */
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Alternate row shading */
+tr:nth-child(even) td {
+    background-color: #f5f5f5;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    transform: scale(0.9);
+}
+
+/* Comments box */
+textarea {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    resize: vertical;
+}
+
+/* Submit button */
+button {
+    margin-top: 20px;
+    padding: 8px 25px;
+    background-color: #e6e6e6;
+    border: 1px solid #cccccc;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #dcdcdc;
+}
